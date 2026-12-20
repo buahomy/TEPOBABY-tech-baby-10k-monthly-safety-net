@@ -1,0 +1,405 @@
+/* People for one role: right-side panel over the app screen. Built on the tokens in mess01.css. */
+
+.m01 .rp-backdrop {
+  position: absolute;
+  z-index: 6;
+  inset: 0;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(0, 0, 0, 0.55);
+  animation: fade-in 160ms ease both;
+}
+
+.m01 .rp {
+  display: flex;
+  width: min(360px, 92%);
+  height: 100%;
+  flex-direction: column;
+  border-left: 1px solid var(--stroke-strong);
+  border-radius: 22px 0 0 22px;
+  background: #11131f;
+  box-shadow: -18px 0 40px rgba(0, 0, 0, 0.45);
+  animation: rp-in 220ms ease both;
+}
+
+@keyframes rp-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+}
+
+.m01 .rp-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 18px 16px 10px;
+  padding-top: max(18px, env(safe-area-inset-top));
+}
+
+.m01 .rp-head-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.m01 .rp-kicker {
+  margin: 0;
+  color: var(--indigo-bright);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.m01 .rp-title {
+  margin: 2px 0 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.m01 .rp-sub {
+  overflow: hidden;
+  margin: 1px 0 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.m01 .rp-icon-btn {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 11px;
+  color: var(--text-secondary);
+  background: var(--surface-raised);
+  font-size: 14px;
+}
+
+.m01 .rp-icon-btn:hover {
+  color: var(--text);
+  background: var(--surface-hover);
+}
+
+.m01 .rp-icon-btn--sm {
+  width: 32px;
+  height: 32px;
+  font-size: 13px;
+}
+
+.m01 .rp-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 16px 10px;
+}
+
+.m01 .rp-body {
+  min-height: 0;
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px 16px max(20px, env(safe-area-inset-bottom));
+}
+
+.m01 .rp-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.m01 .rp-btn {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 12px;
+  color: #fff;
+  background: var(--indigo);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.m01 .rp-btn:hover {
+  background: #575af0;
+}
+
+.m01 .rp-btn--ghost {
+  color: var(--text-secondary);
+  background: var(--surface-raised);
+}
+
+.m01 .rp-link {
+  color: var(--indigo-bright);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.m01 .rp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.m01 .rp-person {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+  background: var(--surface-raised);
+}
+
+.m01 .rp-person-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.m01 .rp-avatar {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--indigo-bright);
+  background: var(--indigo-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.m01 .rp-person-text {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.m01 .rp-name {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.m01 a.rp-name:hover {
+  color: var(--indigo-bright);
+}
+
+.m01 .rp-role {
+  overflow: hidden;
+  color: var(--text-tertiary);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.m01 .rp-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.m01 .rp-select {
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 999px;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.m01 .rp-when {
+  color: var(--text-tertiary);
+  font-size: 11px;
+}
+
+.m01 .rp-note {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.m01 .rp-remove {
+  align-self: flex-start;
+  padding: 0;
+  color: var(--text-tertiary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.m01 .rp-remove:hover {
+  color: #fca5a5;
+}
+
+.m01 .rp-empty {
+  margin: 8px 0;
+  color: var(--text-tertiary);
+  font-size: 13px;
+}
+
+/* ---- form ---- */
+.m01 .rp-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m01 .rp-form-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.m01 .rp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--text-tertiary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.m01 .rp-field input,
+.m01 .rp-field textarea {
+  padding: 9px 11px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 11px;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
+  font: inherit;
+  font-size: 16px; /* 16px stops iOS Safari zooming in on focus */
+  font-weight: 500;
+}
+
+.m01 .rp-field textarea {
+  resize: vertical;
+}
+
+.m01 .rp-field input:focus,
+.m01 .rp-field textarea:focus,
+.m01 .rp-select:focus {
+  border-color: var(--indigo-bright);
+  outline: none;
+}
+
+.m01 .rp-status-pick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.m01 .rp-error {
+  margin: 0;
+  color: #fca5a5;
+  font-size: 12px;
+}
+
+.m01 .rp-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.m01 .rp-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+/* ---- status chips (shared by counts, picker and select) ---- */
+.m01 .rp-chip {
+  padding: 5px 10px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--text-secondary);
+  background: var(--surface-raised);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.m01 button.rp-chip {
+  min-height: 32px;
+}
+
+.m01 .rp-chip.is-current {
+  border-color: currentColor;
+}
+
+.m01 .rp--dm_sent { color: #a5b4fc; }
+.m01 .rp--replied { color: #7dd3fc; }
+.m01 .rp--chat_scheduled { color: #fcd34d; }
+.m01 .rp--chat_done { color: #fdba74; }
+.m01 .rp--referral_asked { color: #f0abfc; }
+.m01 .rp--referred { color: var(--emerald); }
+.m01 .rp--no_reply { color: var(--text-tertiary); }
+
+/* ---- the "People" button on job cards ---- */
+.m01 .people-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  min-height: 30px;
+  margin-left: 50px;
+  padding: 4px 11px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 999px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.m01 .people-btn:hover,
+.m01 .people-btn.has-people {
+  border-color: rgba(129, 140, 248, 0.5);
+  color: var(--text);
+}
+
+.m01 .people-hot {
+  color: #fcd34d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .m01 .rp,
+  .m01 .rp-backdrop {
+    animation: none;
+  }
+}
+
+/* Connect tab: the row under "Pick a job" */
+.m01 .cx-people {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px dashed var(--stroke-strong);
+  border-radius: 14px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.m01 .cx-people .people-btn {
+  flex: 0 0 auto;
+  margin-left: 0;
+}

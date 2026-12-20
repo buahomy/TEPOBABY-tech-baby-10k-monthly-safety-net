@@ -11,10 +11,47 @@ const STATUSES = new Set(["saved", "applied"]);
 // Where an applied job is in the hiring process.
 export const STAGES = ["applied", "oa", "phone", "onsite", "final", "team_match", "offer", "ghosted", "not_proceeding"];
 
+// People the student reached out to about one role, and where each conversation stands.
+export const CONTACT_STATUSES = ["to_reach", "dm_sent", "replied", "chat_scheduled", "chat_done", "referral_asked", "referred", "no_reply"];
+const MAX_CONTACTS = 50;
+
 const mineOf = async (sub) => (await store.get("saved-jobs", sub)) || {};
 const saveMine = (sub, mine) => store.set("saved-jobs", sub, mine);
 
 const str = (v, max) => (typeof v === "string" && v.length <= max ? v : null);
+
+/** Validates a job's contact list. Missing → []. Throws { status: 400 } on bad input. */
+export function cleanContacts(list) {
+  if (list == null) return [];
+  if (!Array.isArray(list)) throw { status: 400, message: "Contacts must be a list." };
+  if (list.length > MAX_CONTACTS) throw { status: 400, message: `Up to ${MAX_CONTACTS} people per job.` };
+  return list.map((c) => {
+    if (!c || typeof c !== "object") throw { status: 400, message: "Each contact must be an object." };
+    const id = str(c.id, 64);
+    const name = str(c.name?.trim?.(), 120);
+    if (!id || !name) throw { status: 400, message: "Each contact needs a name." };
+    const status = c.status ?? "to_reach";
+    if (!CONTACT_STATUSES.includes(status)) throw { status: 400, message: "Unknown contact status." };
+    let link = str(c.link?.trim?.() ?? "", 500) ?? "";
+    if (link) {
+      try {
+        if (!/^https?:$/.test(new URL(link).protocol)) throw new Error();
+      } catch {
+        throw { status: 400, message: "Contact links must start with http:// or https://." };
+      }
+    }
+    const now = new Date().toISOString();
+    return {
+      id,
+      name,
+      role: str(c.role, 120) ?? "",
+      link,
+      status,
+      note: str(c.note, 1000) ?? "",
+      updatedAt: str(c.updatedAt, 40) ?? now,
+    };
+  });
+}
 
 /** Validates and normalizes a job sent by the app. Throws { status: 400 } on bad input. */
 function clean(job) {
@@ -49,6 +86,7 @@ function clean(job) {
     appliedAt: status === "applied" ? (str(job.appliedAt, 40) ?? now) : null,
     stage,
     stageUpdatedAt: stage ? (str(job.stageUpdatedAt, 40) ?? now) : null,
+    contacts: cleanContacts(job.contacts),
   };
 }
 
