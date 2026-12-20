@@ -20,6 +20,30 @@ export const STAGES = [
 ] as const;
 export type Stage = (typeof STAGES)[number]["id"];
 
+/** Where a networking conversation about one role stands. */
+export const CONTACT_STATUSES = [
+  { id: "to_reach", label: "To reach out" },
+  { id: "dm_sent", label: "DM sent" },
+  { id: "replied", label: "Replied" },
+  { id: "chat_scheduled", label: "Coffee chat set" },
+  { id: "chat_done", label: "Coffee chat done" },
+  { id: "referral_asked", label: "Referral asked" },
+  { id: "referred", label: "Referred" },
+  { id: "no_reply", label: "No reply" },
+] as const;
+export type ContactStatus = (typeof CONTACT_STATUSES)[number]["id"];
+
+/** A person you reached out to about one saved job (recruiter, alum, engineer on the team…). */
+export type Contact = {
+  id: string;
+  name: string;
+  role: string;
+  link: string;
+  status: ContactStatus;
+  note: string;
+  updatedAt: string;
+};
+
 export type SavedJob = {
   id: string;
   company: string;
@@ -34,6 +58,7 @@ export type SavedJob = {
   appliedAt: string | null;
   stage?: Stage | null;
   stageUpdatedAt?: string | null;
+  contacts?: Contact[];
 };
 
 
@@ -188,6 +213,11 @@ export function useSavedJobs(signedIn: boolean) {
     setStage: (id: string, stage: Stage) => {
       const job = jobs.find((j) => j.id === id);
       if (job && job.stage !== stage) upsert({ ...job, stage, stageUpdatedAt: new Date().toISOString() }, jobs);
+    },
+    /** The people you reached out to about this job (replaces the whole list). */
+    setContacts: (id: string, contacts: Contact[]) => {
+      const job = jobs.find((j) => j.id === id);
+      if (job) upsert({ ...job, contacts }, jobs);
     },
     remove: (id: string) => remove(id, jobs),
   };

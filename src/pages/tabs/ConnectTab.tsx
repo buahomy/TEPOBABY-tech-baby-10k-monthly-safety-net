@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import CompanyLogo from "../../components/CompanyLogo";
+import RolePeople, { PeopleButton } from "../../components/RolePeople";
 import { User } from "../../utils/auth";
 import { copyText, linkedinPage, peopleUrl, searchUrl } from "../../utils/linkedin";
 import { Profile } from "../../utils/profile";
@@ -86,6 +87,7 @@ export default function ConnectTab({ user, profile, saved, selectedId, onSelect,
   };
 
   const job = saved.jobs.find((j) => j.id === selectedId) || null;
+  const [peopleOpen, setPeopleOpen] = useState(false);
   const company = (useTyped ? typed : job?.company || "").trim();
   const auto = useMemo(() => linkedinPage(company), [company]);
   const page = (company && prefs.pages?.[company.toLowerCase()]) || auto.page;
@@ -151,6 +153,13 @@ export default function ConnectTab({ user, profile, saved, selectedId, onSelect,
             ))}
           </div>
         )}
+        {job && !useTyped && (
+          <div className="cx-people">
+            <span>Track who you DM about this role and where each chat stands.</span>
+            <PeopleButton job={job} onOpen={() => setPeopleOpen(true)} />
+          </div>
+        )}
+        {peopleOpen && job && <RolePeople job={job} onChange={(c) => saved.setContacts(job.id, c)} onClose={() => setPeopleOpen(false)} />}
         {!saved.jobs.length && (
           <p className="block-note">
             Save a job with ♥ to pick it here,{" "}

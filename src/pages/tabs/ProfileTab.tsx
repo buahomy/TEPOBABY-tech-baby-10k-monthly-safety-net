@@ -2,6 +2,7 @@ import { useState } from "react";
 import CommunityLaunchpad from "../../components/CommunityLaunchpad";
 import CompanyLogo from "../../components/CompanyLogo";
 import HeartButton from "../../components/HeartButton";
+import RolePeople, { PeopleButton } from "../../components/RolePeople";
 import Icon from "../../components/Icon";
 import { User } from "../../utils/auth";
 import { timeAgo } from "../../utils/postings";
@@ -23,6 +24,8 @@ type Props = {
 
 function MyJobs({ saved, onBrowse, signedIn }: { saved: SavedJobsApi; onBrowse: () => void; signedIn: boolean }) {
   const [tab, setTab] = useState<JobStatus>("saved");
+  const [peopleFor, setPeopleFor] = useState<string | null>(null);
+  const peopleJob = saved.jobs.find((j) => j.id === peopleFor) || null;
   const counts = {
     saved: saved.jobs.filter((j) => j.status === "saved").length,
     applied: saved.jobs.filter((j) => j.status === "applied").length,
@@ -104,6 +107,7 @@ function MyJobs({ saved, onBrowse, signedIn }: { saved: SavedJobsApi; onBrowse: 
                     Mark applied
                   </button>
                 )}
+                <PeopleButton job={j} onOpen={() => setPeopleFor(j.id)} />
               </div>
               <HeartButton saved label={`${j.title} at ${j.company}`} onToggle={() => saved.remove(j.id)} />
             </li>
@@ -111,6 +115,7 @@ function MyJobs({ saved, onBrowse, signedIn }: { saved: SavedJobsApi; onBrowse: 
         </ul>
       )}
       {saved.error && <p className="ob-error">{saved.error}</p>}
+      {peopleJob && <RolePeople job={peopleJob} onChange={(c) => saved.setContacts(peopleJob.id, c)} onClose={() => setPeopleFor(null)} />}
     </section>
   );
 }
