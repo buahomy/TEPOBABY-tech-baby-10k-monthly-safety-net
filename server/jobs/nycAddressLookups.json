@@ -1,0 +1,62 @@
+{
+ "nourish.com": {
+  "address": "257 Park Ave S, New York, NY 10010",
+  "source": "https://builtin.com/company/nourish/offices",
+  "note": "Built In HQ listing; job posts say Gramercy"
+ },
+ "kalshi.com": {
+  "address": "594 Broadway, New York, NY 10012",
+  "source": "https://lda.senate.gov/filings/public/filing/4638c5ae-69b3-4f87-b568-8666d432d9b9/print",
+  "note": "Senate lobbying filing; Built In agrees (Suite 407)"
+ },
+ "camber.health": {
+  "address": "50 W 23rd St, New York, NY 10010",
+  "source": "https://builtin.com/company/camber/offices",
+  "note": "Built In HQ listing; HighPerformr agrees"
+ },
+ "versemedical.com": {
+  "address": "158 W 27th St, New York, NY 10001",
+  "source": "https://leadiq.com/c/verse-medical/5d289f3d6c628d5488260d8d",
+  "note": "LeadIQ + HighPerformr agree; job posts say Chelsea"
+ },
+ "doublehq.com": {
+  "address": "20 Jay St, Brooklyn, NY 11201",
+  "source": "https://builtin.com/company/double/offices",
+  "note": "Built In HQ listing (Suite 1002); company is remote-first"
+ },
+ "novig.com": {
+  "address": "85 5th Ave, New York, NY 10003",
+  "source": "https://ycombinator.com/companies/novig",
+  "note": "Location on its YC company page; its registered HQ is a 169 Madison Ave mailbox"
+ },
+ "liveflow.com": {
+  "address": "25 E 21st St, New York, NY 10010",
+  "source": "https://www.highperformr.ai/company/liveflow",
+  "note": "Two directories agree; job posts say Flatiron"
+ },
+ "doola.com": {
+  "address": "115 W 27th St, New York, NY 10001",
+  "source": "https://www.cbinsights.com/investor/doola-1",
+  "note": "CB Insights + Prospeo agree"
+ },
+ "pointone.com": {
+  "address": "153 W 27th St, New York, NY 10001",
+  "source": "https://apps.apple.com/us/app/pointone-time/id6740186209",
+  "note": "Company's App Store developer address (Suite 705)"
+ },
+ "odeko.com": {
+  "address": "241 Centre St, New York, NY 10013",
+  "source": "https://www.cbinsights.com/company/odeko",
+  "note": "CB Insights + Clay agree (3rd floor); Little Italy"
+ },
+ "benepass.com": {
+  "address": "41 E 11th St, New York, NY 10003",
+  "source": "https://leadiq.com/c/benepass/5dcab7231b6efee69207838a",
+  "note": "Three directories agree"
+ },
+ "onechronos.com": {
+  "address": "64 Wooster St, New York, NY 10012",
+  "source": "https://commercialobserver.com/2025/09/trading-system-onechronos-takes-7k-sf-at-64-68-wooster-street/",
+  "note": "2025 lease report; FINTRX agrees"
+ }
+}

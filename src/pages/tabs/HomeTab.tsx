@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { Suspense, lazy, useEffect, useState } from "react";
 import CompanyLogo from "../../components/CompanyLogo";
 import HeartButton from "../../components/HeartButton";
 import TierLaunchpad from "../../components/TierLaunchpad";
@@ -8,7 +8,11 @@ import { Profile } from "../../utils/profile";
 import { SavedJobsApi } from "../../utils/savedJobs";
 import { canSaveLocally, pushKey } from "../../utils/accountSync";
 
-// Home tab: 1) job postings  2) company tier list by interview difficulty  3) contractor & startup roles.
+// Home tab: 1) job postings  2) company tier list by interview difficulty  3) contractor & startup roles
+// 4) NYC startup map (under startups).
+
+// The map library is big: load it only when the map section is opened.
+const NycStartupMap = lazy(() => import("../../components/NycStartupMap"));
 
 type Props = { firstName: string; profile: Profile; saved: SavedJobsApi };
 
@@ -37,6 +41,7 @@ type View = {
   remoteNyc?: boolean;
   track?: Track | null;
   shown?: Record<string, number>;
+  showMap?: boolean;
 };
 
 // Role type chips: what kind of tech role. Every role a CS graduate can take on OPT, not only engineering.
@@ -95,6 +100,8 @@ export default function HomeTab({ firstName, profile, saved }: Props) {
   }, [level, windowId, hideNoSponsorship, countries, research, remoteNyc, track]);
 
   const [feed, setFeed] = useState<PostingsResponse | null>(null);
+  const [showMap, setShowMap] = useState(() => readView().showMap ?? false);
+  useEffect(() => writeView({ showMap }), [showMap]);
   const [postings, setPostings] = useState<Posting[]>([]);
   const [loading, setLoading] = useState(true);
   const [loadingMore, setLoadingMore] = useState(false);
@@ -393,6 +400,26 @@ export default function HomeTab({ firstName, profile, saved }: Props) {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* 4) NYC startup map */}
+      <section className="block" aria-labelledby="h-nyc-startups">
+        <div className="block-head">
+          <h2 id="h-nyc-startups">NYC startup map</h2>
+        </div>
+        <p className="block-note">
+          Every startup we could place in Manhattan and Brooklyn, so you can reach out to each one for new grad roles. Hover or
+          tap a logo for its office, careers email, phone, stage and open entry-level roles. Then track who you contacted.
+        </p>
+        {showMap ? (
+          <Suspense fallback={<div className="nm-map nm-map--loading" aria-busy="true" />}>
+            <NycStartupMap saved={saved} />
+          </Suspense>
+        ) : (
+          <button type="button" className="nm-open" onClick={() => setShowMap(true)}>
+            🗺️ Open the NYC startup map
+          </button>
+        )}
       </section>
     </div>
   );

@@ -22,10 +22,22 @@
       "startup": "YC W21"
     },
     {
+      "slug": "alethea",
+      "name": "Alethea",
+      "domain": "alethea.com",
+      "startup": "GV"
+    },
+    {
       "slug": "algolia",
       "name": "Algolia",
       "domain": "algolia.com",
       "startup": "YC W14"
+    },
+    {
+      "slug": "alloy",
+      "name": "Alloy",
+      "domain": "alloy.com",
+      "startup": "Felicis"
     },
     {
       "slug": "alpaca",
@@ -54,6 +66,12 @@
       "name": "Apollo.io",
       "domain": "apollo.io",
       "startup": "YC W16"
+    },
+    {
+      "slug": "aptoslabs",
+      "name": "Aptos Labs",
+      "domain": "aptoslabs.com",
+      "startup": "a16z"
     },
     {
       "slug": "asana",
@@ -85,6 +103,12 @@
       "startup": "YC W25"
     },
     {
+      "slug": "baublebar",
+      "name": "BaubleBar",
+      "domain": "baublebar.com",
+      "startup": "Lerer Hippeau"
+    },
+    {
       "slug": "beam",
       "name": "Beam",
       "domain": "beam.cloud",
@@ -107,6 +131,18 @@
       "domain": "brex.com"
     },
     {
+      "slug": "caladan",
+      "name": "Caladan",
+      "domain": "caladan.bio",
+      "startup": "Lerer Hippeau"
+    },
+    {
+      "slug": "camp",
+      "name": "CAMP",
+      "domain": "camp.com",
+      "startup": "Lerer Hippeau"
+    },
+    {
       "slug": "carbonchain",
       "name": "CarbonChain",
       "domain": "carbonchain.com",
@@ -117,6 +153,12 @@
       "name": "Checkr",
       "domain": "checkr.com",
       "startup": "YC S14"
+    },
+    {
+      "slug": "chicory",
+      "name": "Chicory",
+      "domain": "chicory.co",
+      "startup": "ERA"
     },
     {
       "slug": "chime",
@@ -146,6 +188,24 @@
       "domain": "coinbase.com"
     },
     {
+      "slug": "cookunity",
+      "name": "Cookunity",
+      "domain": "cookunity.com",
+      "startup": "Collaborative Fund"
+    },
+    {
+      "slug": "courtyardinc",
+      "name": "Courtyard.io",
+      "domain": "courtyard.io",
+      "startup": "YC W22"
+    },
+    {
+      "slug": "crossriverbank",
+      "name": "Cross River",
+      "domain": "crossriver.com",
+      "startup": "a16z"
+    },
+    {
       "slug": "databricks",
       "name": "Databricks",
       "domain": "databricks.com"
@@ -154,6 +214,12 @@
       "slug": "datadog",
       "name": "Datadog",
       "domain": "datadoghq.com"
+    },
+    {
+      "slug": "digitalassetcorp",
+      "name": "Digitalasset",
+      "domain": "digitalasset.com",
+      "startup": "a16z"
     },
     {
       "slug": "diligent",
@@ -198,6 +264,12 @@
       "domain": "epicgames.com"
     },
     {
+      "slug": "evolutioniq",
+      "name": "EvolutionIQ",
+      "domain": "evolutioniq.com",
+      "startup": "First Round"
+    },
+    {
       "slug": "faire",
       "name": "Faire",
       "domain": "faire.com"
@@ -211,6 +283,12 @@
       "slug": "flexport",
       "name": "Flexport",
       "domain": "flexport.com"
+    },
+    {
+      "slug": "flourish",
+      "name": "Flourish",
+      "domain": "flourishlabs.ai",
+      "startup": "GV"
     },
     {
       "slug": "generalproximity",
@@ -257,6 +335,12 @@
       "name": "Hazel",
       "domain": "hazelai.com",
       "startup": "YC W24"
+    },
+    {
+      "slug": "hellotend",
+      "name": "Hellotend",
+      "domain": "hellotend.com",
+      "startup": "GV"
     },
     {
       "slug": "hive",
@@ -318,6 +402,12 @@
       "name": "Lattice",
       "domain": "lattice.com",
       "startup": "YC W16"
+    },
+    {
+      "slug": "layerhealth",
+      "name": "Layer Health",
+      "domain": "layerhealth.com",
+      "startup": "GV"
     },
     {
       "slug": "legalist",
@@ -400,6 +490,12 @@
       "startup": "YC W22"
     },
     {
+      "slug": "usenourish",
+      "name": "Nourish",
+      "domain": "nourish.com",
+      "startup": "YC W21"
+    },
+    {
       "slug": "novacredit",
       "name": "Nova Credit",
       "domain": "novacredit.com",
@@ -415,6 +511,12 @@
       "name": "Odeko",
       "domain": "odeko.com",
       "startup": "YC S19"
+    },
+    {
+      "slug": "odinlabs",
+      "name": "ODIN",
+      "domain": "useodin.com",
+      "startup": "First Round"
     },
     {
       "slug": "okta",
@@ -446,6 +548,12 @@
       "startup": "YC W25"
     },
     {
+      "slug": "oulahealth",
+      "name": "Oula",
+      "domain": "oulahealth.com",
+      "startup": "Collaborative Fund"
+    },
+    {
       "slug": "pairteam",
       "name": "Pair Team",
       "domain": "pairteam.com",
@@ -474,9 +582,21 @@
       "domain": "pinterest.com"
     },
     {
+      "slug": "piramidalinc",
+      "name": "Piramidal",
+      "domain": "piramidal.ai",
+      "startup": "YC W24"
+    },
+    {
       "slug": "point72",
       "name": "Point72",
       "domain": "point72.com"
+    },
+    {
+      "slug": "pontera",
+      "name": "Pontera",
+      "domain": "pontera.com",
+      "startup": "Collaborative Fund"
     },
     {
       "slug": "porter",
@@ -489,6 +609,12 @@
       "name": "Postscript",
       "domain": "postscript.io",
       "startup": "YC W19"
+    },
+    {
+      "slug": "axon",
+      "name": "Prepared911",
+      "domain": "prepared911.com",
+      "startup": "a16z"
     },
     {
       "slug": "prodigal",
@@ -513,6 +639,12 @@
       "name": "Qventus",
       "domain": "qventus.com",
       "startup": "YC W15"
+    },
+    {
+      "slug": "radar",
+      "name": "RADAR",
+      "domain": "goradar.com",
+      "startup": "YC W13"
     },
     {
       "slug": "recidiviz",
@@ -584,6 +716,12 @@
       "domain": "spacex.com"
     },
     {
+      "slug": "splice",
+      "name": "Splice",
+      "domain": "splice.com",
+      "startup": "USV"
+    },
+    {
       "slug": "squarespace",
       "name": "Squarespace",
       "domain": "squarespace.com"
@@ -611,6 +749,12 @@
       "domain": "toasttab.com"
     },
     {
+      "slug": "tomorrowhealth",
+      "name": "Tomorrow Health",
+      "domain": "home.tomorrowhealth.com",
+      "startup": "a16z"
+    },
+    {
       "slug": "twilio",
       "name": "Twilio",
       "domain": "twilio.com"
@@ -619,6 +763,12 @@
       "slug": "twitch",
       "name": "Twitch",
       "domain": "twitch.tv"
+    },
+    {
+      "slug": "veranahealth",
+      "name": "Verana Health",
+      "domain": "veranahealth.com",
+      "startup": "GV"
     },
     {
       "slug": "vercel",
@@ -653,6 +803,18 @@
     }
   ],
   "lever": [
+    {
+      "slug": "anchorage",
+      "name": "Anchorage Digital",
+      "domain": "anchorage.com",
+      "startup": "a16z"
+    },
+    {
+      "slug": "baselane",
+      "name": "Baselane",
+      "domain": "baselane.com",
+      "startup": "Collaborative Fund"
+    },
     {
       "slug": "blue",
       "name": "Blue",
@@ -690,6 +852,18 @@
       "startup": "YC W23"
     },
     {
+      "slug": "fireflyon",
+      "name": "Firefly",
+      "domain": "fireflyon.com",
+      "startup": "GV"
+    },
+    {
+      "slug": "gauntlet",
+      "name": "Gauntlet",
+      "domain": "gauntlet.xyz",
+      "startup": "First Round"
+    },
+    {
       "slug": "gridware",
       "name": "Gridware",
       "domain": "gridware.io",
@@ -700,6 +874,24 @@
       "name": "Handoff",
       "domain": "handoff.ai",
       "startup": "YC W20"
+    },
+    {
+      "slug": "heartbeathealth",
+      "name": "Heartbeat Health",
+      "domain": "heartbeathealth.com",
+      "startup": "Lerer Hippeau"
+    },
+    {
+      "slug": "intenseye",
+      "name": "Intenseye",
+      "domain": "intenseye.com",
+      "startup": "ERA"
+    },
+    {
+      "slug": "lumaril-corporation",
+      "name": "Lumaril",
+      "domain": "lumaril.com",
+      "startup": "Felicis"
     },
     {
       "slug": "mashgin",
@@ -717,6 +909,12 @@
       "name": "Multiply Labs",
       "domain": "multiplylabs.com",
       "startup": "YC S16"
+    },
+    {
+      "slug": "mylaurelhealth",
+      "name": "myLaurel",
+      "domain": "mylaurelhealth.com",
+      "startup": "GV"
     },
     {
       "slug": "mytos",
@@ -794,6 +992,12 @@
       "startup": "YC S25"
     },
     {
+      "slug": "thalolabs",
+      "name": "Thalo Labs",
+      "domain": "thalolabs.com",
+      "startup": "Collaborative Fund"
+    },
+    {
       "slug": "thunkable",
       "name": "Thunkable",
       "domain": "thunkable.com",
@@ -854,6 +1058,12 @@
       "startup": "YC W21"
     },
     {
+      "slug": "abridge",
+      "name": "Abridge",
+      "domain": "abridge.com",
+      "startup": "USV"
+    },
+    {
       "slug": "abundant",
       "name": "Abundant",
       "domain": "abundant.ai",
@@ -864,6 +1074,12 @@
       "name": "Accord",
       "domain": "inaccord.com",
       "startup": "YC W20"
+    },
+    {
+      "slug": "adaptivesecurity",
+      "name": "Adaptive Security",
+      "domain": "adaptivesecurity.com",
+      "startup": "a16z"
     },
     {
       "slug": "adaptyv",
@@ -914,6 +1130,18 @@
       "startup": "YC S21"
     },
     {
+      "slug": "allarahealth",
+      "name": "Allara Health",
+      "domain": "allarahealth.com",
+      "startup": "GV"
+    },
+    {
+      "slug": "allium",
+      "name": "Allium",
+      "domain": "allium.so",
+      "startup": "Kleiner Perkins"
+    },
+    {
       "slug": "ambient.ai",
       "name": "Ambient.ai",
       "domain": "ambient.ai",
@@ -960,6 +1188,18 @@
       "name": "Aragorn AI",
       "domain": "aragorn.ai",
       "startup": "YC S22"
+    },
+    {
+      "slug": "arbor",
+      "name": "Arbor",
+      "domain": "joinarbor.com",
+      "startup": "First Round"
+    },
+    {
+      "slug": "argon-ai",
+      "name": "Argon AI, Inc.",
+      "domain": "argon-ai.com",
+      "startup": "YC W24"
     },
     {
       "slug": "arini",
@@ -1014,6 +1254,12 @@
       "name": "Assembly",
       "domain": "assembly.com",
       "startup": "YC W18"
+    },
+    {
+      "slug": "assured-health",
+      "name": "Assured",
+      "domain": "withassured.com",
+      "startup": "First Round"
     },
     {
       "slug": "astro-mechanica",
@@ -1080,6 +1326,18 @@
       "name": "Avoca",
       "domain": "avoca.ai",
       "startup": "YC W23"
+    },
+    {
+      "slug": "away",
+      "name": "Away",
+      "domain": "awaytravel.com",
+      "startup": "Accel"
+    },
+    {
+      "slug": "axleinsure",
+      "name": "Axle",
+      "domain": "axle.insure",
+      "startup": "YC S22"
     },
     {
       "slug": "axle-health",
@@ -1172,6 +1430,12 @@
       "startup": "YC S24"
     },
     {
+      "slug": "hellobrightline",
+      "name": "Brightline",
+      "domain": "brightline.com",
+      "startup": "GV"
+    },
+    {
       "slug": "broccoli",
       "name": "Broccoli AI",
       "domain": "broccoli.com",
@@ -1218,6 +1482,18 @@
       "name": "Candid Health",
       "domain": "joincandidhealth.com",
       "startup": "YC W20"
+    },
+    {
+      "slug": "cantina",
+      "name": "Cantina",
+      "domain": "cantina.com",
+      "startup": "Lerer Hippeau"
+    },
+    {
+      "slug": "capsa",
+      "name": "Capsa AI",
+      "domain": "capsa.ai",
+      "startup": "Antler"
     },
     {
       "slug": "captivateiq",
@@ -1387,6 +1663,12 @@
       "startup": "YC W23"
     },
     {
+      "slug": "conductorai",
+      "name": "ConductorAI",
+      "domain": "conductorai.com",
+      "startup": "a16z"
+    },
+    {
       "slug": "conduit",
       "name": "Conduit",
       "domain": "helloconduit.com",
@@ -1411,10 +1693,28 @@
       "startup": "YC W23"
     },
     {
+      "slug": "counsel",
+      "name": "Counsel Health",
+      "domain": "counselhealth.com",
+      "startup": "a16z"
+    },
+    {
+      "slug": "craniometrix",
+      "name": "Craniometrix",
+      "domain": "craniometrix.com",
+      "startup": "YC W22"
+    },
+    {
       "slug": "credal",
       "name": "Credal.ai",
       "domain": "credal.ai",
       "startup": "YC W23"
+    },
+    {
+      "slug": "crowdvolt",
+      "name": "CrowdVolt",
+      "domain": "crowdvolt.com",
+      "startup": "YC W24"
     },
     {
       "slug": "ctgt",
@@ -1477,10 +1777,34 @@
       "startup": "YC S19"
     },
     {
+      "slug": "delinea",
+      "name": "Delinea",
+      "domain": "delinea.com",
+      "startup": "GV"
+    },
+    {
+      "slug": "didero",
+      "name": "Didero",
+      "domain": "didero.ai",
+      "startup": "First Round"
+    },
+    {
+      "slug": "dili",
+      "name": "dili",
+      "domain": "dili.com",
+      "startup": "YC S23"
+    },
+    {
       "slug": "diligencesquared",
       "name": "DiligenceSquared",
       "domain": "diligencesquared.com",
       "startup": "YC F25"
+    },
+    {
+      "slug": "diode",
+      "name": "Diode Computers, Inc.",
+      "domain": "diode.computer",
+      "startup": "YC S24"
     },
     {
       "slug": "dispatch",
@@ -1489,10 +1813,22 @@
       "startup": "YC S26"
     },
     {
+      "slug": "distributed-spectrum",
+      "name": "Distributed Spectrum",
+      "domain": "distributedspectrum.com",
+      "startup": "Felicis"
+    },
+    {
       "slug": "ditto",
       "name": "Ditto",
       "domain": "dittowords.com",
       "startup": "YC W20"
+    },
+    {
+      "slug": "doctronic",
+      "name": "Doctronic",
+      "domain": "doctronic.ai",
+      "startup": "USV"
     },
     {
       "slug": "dodo",
@@ -1513,6 +1849,12 @@
       "startup": "YC S21"
     },
     {
+      "slug": "dualentry",
+      "name": "DualEntry",
+      "domain": "dualentry.com",
+      "startup": "GV"
+    },
+    {
       "slug": "duffel",
       "name": "Duffel",
       "domain": "duffel.com",
@@ -1531,6 +1873,12 @@
       "startup": "YC S15"
     },
     {
+      "slug": "eisen",
+      "name": "Eisen",
+      "domain": "witheisen.com",
+      "startup": "First Round"
+    },
+    {
       "slug": "ekho",
       "name": "Ekho",
       "domain": "ekho.com",
@@ -1546,6 +1894,12 @@
       "slug": "elevenlabs",
       "name": "ElevenLabs",
       "domain": "elevenlabs.io"
+    },
+    {
+      "slug": "eliseai",
+      "name": "EliseAI",
+      "domain": "eliseai.com",
+      "startup": "a16z"
     },
     {
       "slug": "ello",
@@ -1596,10 +1950,28 @@
       "startup": "YC W22"
     },
     {
+      "slug": "extend",
+      "name": "Extend",
+      "domain": "extend.ai",
+      "startup": "YC W23"
+    },
+    {
+      "slug": "f2-ai",
+      "name": "F2",
+      "domain": "f2.ai",
+      "startup": "YC S25"
+    },
+    {
       "slug": "fernstone",
       "name": "Fernstone",
       "domain": "fernstone.com",
       "startup": "YC F25"
+    },
+    {
+      "slug": "ferryhealth",
+      "name": "Ferry Health",
+      "domain": "ferry.health",
+      "startup": "a16z"
     },
     {
       "slug": "fieldguide",
@@ -1692,10 +2064,28 @@
       "startup": "YC W21"
     },
     {
+      "slug": "fomo-labs",
+      "name": "fomo",
+      "domain": "fomo.family",
+      "startup": "USV"
+    },
+    {
+      "slug": "formal",
+      "name": "Formal",
+      "domain": "formal.ai",
+      "startup": "YC S20"
+    },
+    {
       "slug": "formance",
       "name": "Formance",
       "domain": "formance.com",
       "startup": "YC S21"
+    },
+    {
+      "slug": "fortell",
+      "name": "Fortell",
+      "domain": "fortell.com",
+      "startup": "Founders Fund"
     },
     {
       "slug": "fortuna-health",
@@ -1738,6 +2128,24 @@
       "name": "General Astronautics",
       "domain": "generalastro.com",
       "startup": "YC W26"
+    },
+    {
+      "slug": "generalintelligencecompany",
+      "name": "General Intelligence Company",
+      "domain": "generalintelligencecompany.com",
+      "startup": "USV"
+    },
+    {
+      "slug": "generalintuition-medal",
+      "name": "General Intuition",
+      "domain": "generalintuition.com",
+      "startup": "Collaborative Fund"
+    },
+    {
+      "slug": "genesis",
+      "name": "Genesis Global",
+      "domain": "genesis.global",
+      "startup": "GV"
     },
     {
       "slug": "gigs",
@@ -1823,10 +2231,22 @@
       "startup": "YC S23"
     },
     {
+      "slug": "hebbia-ai",
+      "name": "Hebbia",
+      "domain": "hebbia.com",
+      "startup": "a16z"
+    },
+    {
       "slug": "hedge",
       "name": "Hedge",
       "domain": "hedgespecialty.com",
       "startup": "YC S26"
+    },
+    {
+      "slug": "henry.ai",
+      "name": "Henry",
+      "domain": "henry.ai",
+      "startup": "YC S24"
     },
     {
       "slug": "herondata",
@@ -1838,6 +2258,18 @@
       "slug": "hex",
       "name": "Hex",
       "domain": "hex.tech"
+    },
+    {
+      "slug": "heymilo",
+      "name": "HeyMilo AI",
+      "domain": "heymilo.ai",
+      "startup": "ERA"
+    },
+    {
+      "slug": "higgsfieldai",
+      "name": "Higgsfield",
+      "domain": "higgsfield.ai",
+      "startup": "Accel"
     },
     {
       "slug": "hockeystack",
@@ -1990,6 +2422,12 @@
       "startup": "YC S24"
     },
     {
+      "slug": "kiddom",
+      "name": "Kiddom",
+      "domain": "kiddom.co",
+      "startup": "Khosla"
+    },
+    {
       "slug": "kingdom",
       "name": "Kingdom",
       "domain": "kingdomsuperculture.com",
@@ -2085,6 +2523,12 @@
       "startup": "YC W21"
     },
     {
+      "slug": "loula",
+      "name": "Loula",
+      "domain": "joinloula.com",
+      "startup": "YC W23"
+    },
+    {
       "slug": "lucis",
       "name": "Lucis",
       "domain": "lucis.life",
@@ -2101,6 +2545,12 @@
       "name": "Luminal",
       "domain": "luminal.com",
       "startup": "YC S25"
+    },
+    {
+      "slug": "m7health",
+      "name": "M7",
+      "domain": "m7health.com",
+      "startup": "First Round"
     },
     {
       "slug": "mach9",
@@ -2187,6 +2637,12 @@
       "startup": "YC W22"
     },
     {
+      "slug": "mirage",
+      "name": "Mirage",
+      "domain": "mirage.app",
+      "startup": "a16z"
+    },
+    {
       "slug": "misolabs",
       "name": "Miso Labs",
       "domain": "misolabs.ai",
@@ -2202,6 +2658,12 @@
       "name": "Modern Treasury",
       "domain": "moderntreasury.com",
       "startup": "YC S18"
+    },
+    {
+      "slug": "moment",
+      "name": "Moment",
+      "domain": "moment.com",
+      "startup": "a16z"
     },
     {
       "slug": "momentic",
@@ -2299,6 +2761,12 @@
       "startup": "YC S21"
     },
     {
+      "slug": "odyssey",
+      "name": "Odyssey",
+      "domain": "withodyssey.com",
+      "startup": "a16z"
+    },
+    {
       "slug": "offdeal",
       "name": "OffDeal",
       "domain": "offdeal.io",
@@ -2309,6 +2777,24 @@
       "name": "Offstream",
       "domain": "useoffstream.com",
       "startup": "YC S24"
+    },
+    {
+      "slug": "olympus",
+      "name": "Olympus Auto",
+      "domain": "olympus.auto",
+      "startup": "YC W22"
+    },
+    {
+      "slug": "omnea",
+      "name": "Omnea",
+      "domain": "omnea.co",
+      "startup": "First Round"
+    },
+    {
+      "slug": "omni",
+      "name": "Omni Analytics",
+      "domain": "omni.co",
+      "startup": "GV"
     },
     {
       "slug": "onerobot",
@@ -2358,10 +2844,22 @@
       "startup": "YC W19"
     },
     {
+      "slug": "owkin",
+      "name": "Owkin",
+      "domain": "owkin.com",
+      "startup": "GV"
+    },
+    {
       "slug": "padlet",
       "name": "Padlet",
       "domain": "padlet.com",
       "startup": "YC W13"
+    },
+    {
+      "slug": "pangramlabs",
+      "name": "Pangram",
+      "domain": "pangram.com",
+      "startup": "a16z"
     },
     {
       "slug": "paradigm",
@@ -2382,10 +2880,28 @@
       "startup": "YC W26"
     },
     {
+      "slug": "partiful",
+      "name": "Partiful",
+      "domain": "partiful.com",
+      "startup": "GV"
+    },
+    {
+      "slug": "pasito",
+      "name": "Pasito",
+      "domain": "pasito.ai",
+      "startup": "YC S22"
+    },
+    {
       "slug": "pax-historia",
       "name": "Pax Historia",
       "domain": "paxhistoria.co",
       "startup": "YC W26"
+    },
+    {
+      "slug": "pearlhealth",
+      "name": "Pearl Health",
+      "domain": "pearlhealth.com",
+      "startup": "a16z"
     },
     {
       "slug": "permitflow",
@@ -2417,6 +2933,12 @@
       "startup": "YC S24"
     },
     {
+      "slug": "pilot-fiber",
+      "name": "Pilot Fiber",
+      "domain": "pilotfiber.com",
+      "startup": "USV"
+    },
+    {
       "slug": "pirros",
       "name": "Pirros",
       "domain": "pirros.com",
@@ -2433,6 +2955,12 @@
       "name": "Pocket",
       "domain": "heypocket.com",
       "startup": "YC W26"
+    },
+    {
+      "slug": "podium-automation",
+      "name": "Podium Automation",
+      "domain": "podiumautomation.com",
+      "startup": "a16z"
     },
     {
       "slug": "pointone",
@@ -2470,6 +2998,12 @@
       "startup": "YC S17"
     },
     {
+      "slug": "preql",
+      "name": "Preql AI",
+      "domain": "preql.ai",
+      "startup": "Felicis"
+    },
+    {
       "slug": "probablygenetic",
       "name": "Probably Genetic",
       "domain": "probablygenetic.com",
@@ -2486,6 +3020,24 @@
       "name": "Proof of Human",
       "domain": "poh.org",
       "startup": "YC S23"
+    },
+    {
+      "slug": "propel",
+      "name": "Propel",
+      "domain": "propel.app",
+      "startup": "a16z"
+    },
+    {
+      "slug": "prosper-ai",
+      "name": "Prosper",
+      "domain": "getprosper.ai",
+      "startup": "YC S23"
+    },
+    {
+      "slug": "protege",
+      "name": "Protege",
+      "domain": "withprotege.ai",
+      "startup": "a16z"
     },
     {
       "slug": "provision",
@@ -2545,6 +3097,12 @@
       "slug": "ramp",
       "name": "Ramp",
       "domain": "ramp.com"
+    },
+    {
+      "slug": "raspberry",
+      "name": "Raspberry AI",
+      "domain": "raspberry.ai",
+      "startup": "a16z"
     },
     {
       "slug": "reach",
@@ -2624,10 +3182,22 @@
       "startup": "YC S18"
     },
     {
+      "slug": "revion",
+      "name": "Revion",
+      "domain": "revion.inc",
+      "startup": "YC W26"
+    },
+    {
       "slug": "reviserobotics",
       "name": "Revise Robotics",
       "domain": "reviserobotics.com",
       "startup": "YC W25"
+    },
+    {
+      "slug": "rivertechnologies",
+      "name": "River Technologies",
+      "domain": "rivertechnologies.com",
+      "startup": "Founders Fund"
     },
     {
       "slug": "rivet",
@@ -2652,6 +3222,12 @@
       "name": "Rollstack",
       "domain": "rollstack.com",
       "startup": "YC W23"
+    },
+    {
+      "slug": "rox-data-corp",
+      "name": "Rox",
+      "domain": "rox.com",
+      "startup": "GV"
     },
     {
       "slug": "runa",
@@ -2808,6 +3384,12 @@
       "startup": "YC W22"
     },
     {
+      "slug": "spherecast",
+      "name": "Spherecast",
+      "domain": "spherecast.ai",
+      "startup": "YC S24"
+    },
+    {
       "slug": "spruceid",
       "name": "SpruceID",
       "domain": "spruceid.com",
@@ -2820,10 +3402,34 @@
       "startup": "YC S24"
     },
     {
+      "slug": "pear-vc",
+      "name": "Spur",
+      "domain": "spurtest.com",
+      "startup": "YC S24"
+    },
+    {
+      "slug": "getsquire",
+      "name": "Squire Technologies",
+      "domain": "getsquire.com",
+      "startup": "YC S16"
+    },
+    {
       "slug": "stable",
       "name": "Stable",
       "domain": "usestable.com",
       "startup": "YC W20"
+    },
+    {
+      "slug": "stedi",
+      "name": "Stedi",
+      "domain": "stedi.com",
+      "startup": "USV"
+    },
+    {
+      "slug": "stensul",
+      "name": "Stensul",
+      "domain": "stensul.com",
+      "startup": "First Round"
     },
     {
       "slug": "stepful",
@@ -2842,6 +3448,12 @@
       "name": "Stream",
       "domain": "stream.claims",
       "startup": "YC S22"
+    },
+    {
+      "slug": "stuut-ai",
+      "name": "Stuut",
+      "domain": "stuut.ai",
+      "startup": "a16z"
     },
     {
       "slug": "supabase",
@@ -2873,6 +3485,12 @@
       "startup": "YC S25"
     },
     {
+      "slug": "tabz",
+      "name": "Tabz",
+      "domain": "runontabz.com",
+      "startup": "ERA"
+    },
+    {
       "slug": "tailor",
       "name": "Tailor",
       "domain": "tailor.tech",
@@ -2883,6 +3501,12 @@
       "name": "Taktile",
       "domain": "taktile.com",
       "startup": "YC S20"
+    },
+    {
+      "slug": "talkiatry",
+      "name": "Talkiatry",
+      "domain": "talkiatry.com",
+      "startup": "a16z"
     },
     {
       "slug": "tamarindbio",
@@ -2945,6 +3569,12 @@
       "startup": "YC S24"
     },
     {
+      "slug": "tin-can",
+      "name": "Tin Can",
+      "domain": "tincan.kids",
+      "startup": "Collaborative Fund"
+    },
+    {
       "slug": "titan",
       "name": "Titan",
       "domain": "titan.com",
@@ -2973,6 +3603,18 @@
       "name": "TRM Labs",
       "domain": "trmlabs.com",
       "startup": "YC S19"
+    },
+    {
+      "slug": "trovy",
+      "name": "Trovy",
+      "domain": "trovy.com",
+      "startup": "Kleiner Perkins"
+    },
+    {
+      "slug": "truelinkfinancial",
+      "name": "True Link",
+      "domain": "truelinkfinancial.com",
+      "startup": "YC S13"
     },
     {
       "slug": "tsenta",
@@ -3021,6 +3663,12 @@
       "name": "Usul",
       "domain": "usul.com",
       "startup": "YC S24"
+    },
+    {
+      "slug": "valkryn",
+      "name": "Valkryn",
+      "domain": "valkryn.co",
+      "startup": "a16z"
     },
     {
       "slug": "vanta",
@@ -3082,6 +3730,12 @@
       "startup": "YC W22"
     },
     {
+      "slug": "volta",
+      "name": "Volta",
+      "domain": "volta.com",
+      "startup": "a16z"
+    },
+    {
       "slug": "vooma",
       "name": "Vooma",
       "domain": "vooma.ai",
@@ -3100,6 +3754,12 @@
       "startup": "YC S19"
     },
     {
+      "slug": "warp",
+      "name": "Warp",
+      "domain": "warp.co",
+      "startup": "YC W23"
+    },
+    {
       "slug": "watershed",
       "name": "Watershed",
       "domain": "watershed.com"
@@ -3115,6 +3775,12 @@
       "name": "Webflow",
       "domain": "webflow.com",
       "startup": "YC S13"
+    },
+    {
+      "slug": "wisdom-ai",
+      "name": "WisdomAI",
+      "domain": "wisdom.ai",
+      "startup": "Kleiner Perkins"
     },
     {
       "slug": "wonderly",
@@ -3145,6 +3811,12 @@
       "name": "Zensors",
       "domain": "zensors.com",
       "startup": "YC S21"
+    },
+    {
+      "slug": "zeromark",
+      "name": "ZeroMark",
+      "domain": "zeromark.com",
+      "startup": "a16z"
     },
     {
       "slug": "ziina",

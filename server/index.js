@@ -16,6 +16,7 @@ import { allPostings, feedEvents, knownDomain, queryPostings, runDailyUpdate, st
 import { TRACKS } from "./jobs/classify.js";
 import { onVercel } from "./store.js";
 import { getLogo } from "./jobs/logos.js";
+import { nycDomains, nycStartups } from "./nycStartups.js";
 import fs from "node:fs";
 import { getProfile, saveAnswers } from "./profileStore.js";
 import { importSaved, listSaved, removeSaved, upsertSaved } from "./savedJobsStore.js";
@@ -436,6 +437,14 @@ app.get("/api/postings", async (req, res) => {
   );
 });
 
+// NYC startup map (Home → Startups): startups with an office in Manhattan or Brooklyn, with
+// their entry-level and new grad roles from today's feed.
+app.get("/api/startups/nyc", async (_req, res) => {
+  await syncFromStore();
+  res.set("Cache-Control", "public, max-age=300");
+  res.json(nycStartups());
+});
+
 // Launchpad logos: companies in "Company tiers" (src/data/tiers.json) and the programs &
 // organizations suggested on Profile (src/data/communities.json). Organizations use their own
 // website's icon (or an explicit `logo`) before the favicon services.
@@ -446,12 +455,14 @@ const LAUNCHPAD = new Map([
   ...readData("resources.json").boards.map((b) => [b.domain, { site: b.url }]),
 ]);
 
+const NYC_DOMAINS = nycDomains();
+
 // Company logo, fetched once and cached (see server/jobs/logos.js). Only domains that appear in
 // current postings or a launchpad are served, so this can't be used as an open proxy.
 app.get("/api/logo/:domain", async (req, res) => {
   const domain = String(req.params.domain).toLowerCase();
   await syncFromStore();
-  if (!knownDomain(domain) && !LAUNCHPAD.has(domain)) return res.status(404).end();
+  if (!knownDomain(domain) && !LAUNCHPAD.has(domain) && !NYC_DOMAINS.has(domain)) return res.status(404).end();
   try {
     const logo = await getLogo(domain, LAUNCHPAD.get(domain));
     if (!logo) {

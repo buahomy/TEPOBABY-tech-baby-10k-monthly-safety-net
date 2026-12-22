@@ -198,6 +198,8 @@ export function useSavedJobs(signedIn: boolean) {
     isSaved,
     /** Heart button: save if not saved, unsave if saved. */
     toggle: (p: Posting) => (isSaved(p.id) ? remove(p.id, jobs) : upsert(fromPosting(p), jobs)),
+    /** Save something that isn't a posting (e.g. a startup you're reaching out to from the NYC map). */
+    add: (job: SavedJob) => upsert(job, jobs),
     setStatus: (id: string, status: JobStatus) => {
       const job = jobs.find((j) => j.id === id);
       if (!job) return;
