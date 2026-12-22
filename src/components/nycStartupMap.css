@@ -1,0 +1,504 @@
+/* NYC startup map (Home → Startups) */
+
+.m01 .nm {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr); /* the sideways-scrolling chip row must not widen the section */
+  gap: 10px;
+}
+
+.m01 .nm-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.m01 .nm-stats span {
+  display: grid;
+  gap: 1px;
+  padding: 8px 10px;
+  border: 1px solid var(--stroke);
+  border-radius: 12px;
+  color: var(--text-tertiary);
+  font-size: 11px;
+  line-height: 1.25;
+  background: var(--surface-raised);
+}
+
+.m01 .nm-stats b {
+  color: var(--text);
+  font-size: 17px;
+}
+
+.m01 .nm-stats .is-good b {
+  color: var(--emerald);
+}
+
+.m01 .nm-controls {
+  display: grid;
+  gap: 6px;
+}
+
+.m01 .nm-search {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 999px;
+  color: var(--text);
+  font: inherit;
+  font-size: 16px; /* no zoom on iOS */
+  background: var(--surface-raised);
+}
+
+.m01 .nm-search::placeholder {
+  color: var(--text-tertiary);
+  font-size: 13px;
+}
+
+.m01 .nm-borough {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 2px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 999px;
+}
+
+.m01 .nm-borough button {
+  padding: 5px 9px;
+  border-radius: 999px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.m01 .nm-borough button.is-on {
+  color: #0b0d17;
+  background: var(--text);
+}
+
+.m01 .nm-map-wrap {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+}
+
+.m01 .nm-map {
+  width: 100%;
+  height: 440px;
+  background: #0b0d17;
+}
+
+.m01 .nm-map--loading {
+  border-radius: 16px;
+  animation: nm-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes nm-pulse {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.m01 .nm-map .maplibregl-ctrl-attrib {
+  font-size: 9px;
+}
+
+/* Logo pins */
+.m01 .nm-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+.m01 .nm-pin.has-roles {
+  border-color: var(--indigo-bright);
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.45), 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+.m01 .nm-pin.is-reached {
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.45), 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+.m01 .nm-pin:hover,
+.m01 .nm-pin.is-active {
+  z-index: 3;
+  transform: scale(1.35);
+}
+
+.m01 .nm-pin-logo {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 7px;
+}
+
+.m01 .nm-pin-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.m01 .nm-pin-logo.is-letter {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  background: var(--indigo);
+}
+
+.m01 .nm-legend {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: flex;
+  gap: 8px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 700;
+  background: rgba(11, 13, 23, 0.8);
+  pointer-events: none;
+}
+
+.m01 .nm-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 3px;
+  border-radius: 3px;
+  vertical-align: -0.5px;
+}
+
+.m01 .nm-dot--roles {
+  background: var(--indigo-bright);
+}
+
+.m01 .nm-dot--reached {
+  background: var(--emerald);
+}
+
+/* Details card: docked at the bottom of the map so it always fits the phone frame */
+.m01 .nm-card {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  left: 8px;
+  z-index: 5;
+  display: grid;
+  gap: 8px;
+  max-height: calc(100% - 16px);
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 14px;
+  background: rgba(14, 17, 31, 0.97);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  animation: fade-in 0.12s ease;
+  overscroll-behavior: contain;
+}
+
+.m01 .nm-card.is-pinned {
+  border-color: rgba(99, 102, 241, 0.6);
+}
+
+.m01 .nm-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.m01 .nm-logo {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  border-radius: 9px;
+  color: #fff;
+  font-weight: 800;
+  background: var(--indigo);
+}
+
+.m01 .nm-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
+
+.m01 .nm-card-title {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+}
+
+.m01 .nm-card-name {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.m01 .nm-card-sub {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.m01 .nm-card-x {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  color: var(--text-tertiary);
+  font-size: 13px;
+}
+
+.m01 .nm-card-x:hover {
+  color: var(--text);
+  background: var(--surface-raised);
+}
+
+.m01 .nm-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.m01 .nm-fact {
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--surface-raised);
+}
+
+.m01 .nm-dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+  margin: 0;
+  font-size: 12px;
+}
+
+.m01 .nm-dl dt {
+  color: var(--text-tertiary);
+  font-weight: 700;
+}
+
+.m01 .nm-dl dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.m01 .nm-dl a,
+.m01 .nm-roles a {
+  color: var(--indigo-bright);
+  text-decoration: none;
+}
+
+.m01 .nm-muted {
+  color: var(--text-tertiary);
+}
+
+.m01 .nm-roles {
+  padding-top: 8px;
+  border-top: 1px solid var(--stroke);
+  font-size: 12px;
+}
+
+.m01 .nm-roles-head {
+  margin-bottom: 4px;
+  color: var(--text);
+  font-weight: 800;
+}
+
+.m01 .nm-roles ul {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.m01 .nm-roles li {
+  display: grid;
+  gap: 1px;
+}
+
+.m01 .nm-role-meta {
+  color: var(--text-tertiary);
+  font-size: 11px;
+}
+
+.m01 .nm-roles-none {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.m01 .nm-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.m01 .nm-outreach {
+  padding: 7px 12px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--indigo);
+}
+
+.m01 .nm-outreach.is-reached {
+  color: #052e1f;
+  background: var(--emerald);
+}
+
+.m01 .nm-src {
+  color: var(--text-tertiary);
+  font-size: 10px;
+}
+
+.m01 .nm-hint {
+  margin: -4px 0 0;
+  color: var(--text-tertiary);
+  font-size: 11px;
+}
+
+/* List under the map */
+.m01 .nm-list {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.m01 .nm-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--stroke);
+  border-radius: 12px;
+  text-align: left;
+  background: var(--surface-raised);
+}
+
+.m01 .nm-row:hover {
+  border-color: var(--stroke-strong);
+}
+
+.m01 .nm-row.is-reached {
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.m01 .nm-row .nm-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+}
+
+.m01 .nm-row-copy {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+
+.m01 .nm-row-name {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.m01 .nm-row-detail {
+  overflow: hidden;
+  color: var(--text-tertiary);
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.m01 .nm-tag {
+  flex: none;
+  margin-left: 6px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.m01 .nm-tag--roles {
+  color: #c7d2fe;
+  background: rgba(99, 102, 241, 0.2);
+}
+
+.m01 .nm-tag--reached {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.15);
+}
+
+.m01 .nm-more,
+.m01 .nm-unplaced-toggle {
+  justify-self: start;
+  padding: 6px 0;
+  color: var(--indigo-bright);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.m01 .nm-unplaced {
+  display: grid;
+  gap: 6px;
+}
+
+.m01 .nm-note {
+  margin: 0;
+  color: var(--text-tertiary);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+
+.m01 .nm-backer {
+  padding: 7px 12px;
+  border: 1px solid var(--stroke-strong);
+  border-radius: 999px;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 16px; /* no zoom on iOS */
+  background: var(--surface-raised);
+}
+
+.m01 .nm-fact--backers {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.12);
+}
+
+.m01 .nm-cite {
+  font-size: 11px;
+  opacity: 0.8;
+}
